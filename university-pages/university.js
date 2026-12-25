@@ -780,8 +780,6 @@ const uni = async () => {
   const cardsPerPage = 9;
   const currentPage = 1;
 
-  let filteredData =
-    data;
 
   const elements =
     crElement(
@@ -789,7 +787,7 @@ const uni = async () => {
       null,
       container,
       containercontact,
-      filteredData
+      data
     );
 
   const searchopt1 =
@@ -864,15 +862,5 @@ const uni = async () => {
 };
 
 uni();
-crElement({
-  action: "createCard",
-  university,
-  cardsContainer,
-  getUniversityType
-});
-
-crElement("card", university);
-
-const elements = crElement();
 
 crElement()
